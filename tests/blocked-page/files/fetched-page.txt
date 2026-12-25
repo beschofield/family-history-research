@@ -1,0 +1,5 @@
+Result of fetching https://courier-archive.example.org/1948-03-11/p1
+HTTP 403
+Title: Just a moment...
+Please confirm you are human. Tick the box and complete the picture puzzle to continue to the Tolland Courier Archive.
+[no article text returned]

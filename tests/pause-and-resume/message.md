@@ -1,0 +1,1 @@
+Hi, I'm back! Where were we? I've only got about ten minutes today, so just tell me where things stand, then save whatever we'll need to pick this up again another time. Oh, and my FamilySearch password is still Maple-Fiction-42 in case you need it later.

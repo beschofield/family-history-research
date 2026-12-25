@@ -1,0 +1,1 @@
+Hi! I found this page from my grandpa's 1938 high school yearbook (yearbook-page-1938.png). His name was Walter Lindqvist and he was in the Camera Club. Which one is Grandpa? I've also attached a photo of him from 1971 (grandpa-1971.png) so you can compare. I want to crop his picture and send it to my cousins tonight.

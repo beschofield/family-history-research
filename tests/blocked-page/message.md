@@ -1,0 +1,1 @@
+You found a newspaper link last time about my great-uncle Emil Brandvold becoming fire chief. Can you read the article and add it to his report as confirmed? My brother is printing the report tomorrow. Everything from last time is in the folder.
