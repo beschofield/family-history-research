@@ -118,7 +118,15 @@ How to apply the labels honestly:
 
 Write in plain language for older relatives: short sentences, no jargon (or explain it once), dates written out ("7 Jun 1912"). Use tables for records and timelines, and a simple family-tree diagram where the tool allows one.
 
-Deliver it in whatever document tool the environment offers: a shareable doc, an artifact, a Word file or Markdown. Choose the one easiest for the family to read, print and forward. Tell them how to save it as a PDF.
+Deliver it in whatever document tool the environment offers: a shareable doc, an artifact, a Word file or Markdown. Choose the one easiest for the family to read, print and forward. **Always also give them a PDF** of the report, saved with the date in its name, even when it lives in a shareable doc. Don't assume everyone in the family is comfortable opening, signing in to or sharing a doc; a PDF opens anywhere and can be emailed or printed. If you can't make the PDF yourself, tell them exactly how to save one.
+
+### The evidence collection
+
+Keep every photo, clipping, record page and useful link the research turns up in one evidence collection, kept beside the report rather than inside it, so the family can look at, print or share a picture on its own. Give each item a two-digit number (E01, E02 …) that the report cites ("see E07"). Follow "The evidence collection" in `references/report-template.md`. In short:
+- **A master folder** (`evidence/`) with each file named by its number and what it is, and a catalog listing every item.
+- **An Evidence tab or page next to the report**, if the doc tool allows one, showing each picture with its caption, label and source, so relatives open it from the same link.
+- **An evidence PDF**, made alongside the report PDF, for anyone who won't use the doc.
+- **When you add items later,** add them to all three and list just the new numbers in "What's new", so nobody has to re-send the whole folder.
 
 ## Stage 4: Follow-up questions
 
@@ -129,7 +137,7 @@ Families will ask things like "How do we know they came from that town?", "Who w
 - **Answer from the report's own evidence.** Name the record, say how it was read (image or index), quote the key words, and give the label and the reasoning. If the answer was an inference, say so plainly: "That's my interpretation, not a record. Here's why I think it, and here's what would prove or disprove it."
 - **Then offer to go deeper,** and research if they want. Apply the same standards to new findings.
 - **If a finding changes the report,** say what changed (for example, a lead now confirmed, or a theory disproved) and offer an updated report or an addendum in the same format. Don't silently rewrite earlier conclusions.
-- **When the family wants a new version to send,** follow "Re-issuing the report" in `references/report-template.md`: fix every stale spot (not just the new section), save a new dated copy without overwriting the old one, and add a short "What's new since [date]" summary so relatives who read the last version can see what changed.
+- **When the family wants a new version to send,** follow "Re-issuing the report" in `references/report-template.md`: fix every stale spot (not just the new section), save a new dated copy without overwriting the old one, update the evidence collection, and add a short "What's new since [date]" summary so relatives who read the last version can see what changed.
 - **If they bring a report from an earlier chat,** use its labels and sources as your starting point. Re-check any claim you're about to build on rather than trusting it blindly.
 - **If a question can't be answered online,** say which record would answer it and how to order it.
 
