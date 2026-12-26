@@ -1,6 +1,6 @@
 ---
 name: family-history-research
-description: Research one ancestor or relative from what the family already knows, and write a family-friendly report in which every fact is labelled by how strong its evidence is (confirmed from an original record, confirmed from an index, family account, probable, inference, unverified lead, contradiction), with sources and record IDs. Then answer follow-up questions about any part of the report and dig deeper. Use this whenever someone wants to look up a grandparent, great-grandparent or other relative; asks about family history, genealogy, ancestry, immigration, where a relative came from or is buried; shares old family notes, documents, photos or stories about a relative; or asks a question about a family history report made earlier, even if they never say "genealogy".
+description: Research one ancestor or relative from what the family already knows, and write a family-friendly report in which every fact is labelled by how strong its evidence is (confirmed from an original record, confirmed from an index, family account, probable, inference, unverified lead, contradiction), with sources and record IDs. Then answer follow-up questions about any part of the report and dig deeper. Use this whenever someone wants to look up a grandparent, great-grandparent or other relative; asks about family history, genealogy, ancestry, immigration, where a relative came from or is buried; shares old family notes, documents, photos or stories about a relative; wants to track down a particular old photo, document or event involving a relative; or asks a question about a family history report made earlier, even if they never say "genealogy".
 ---
 
 # Family history research
@@ -55,10 +55,21 @@ Habits that make the report trustworthy:
 - **Record how you read everything as you go:** the record, its ID or link, image or index, and anything hard to read (mark it with "(?)"). The report and every follow-up depend on this log.
 - **Keep contradictions.** If two records give different birth dates, report both and say which is more reliable and why. Don't quietly pick one.
 - **Search systematically when search tools fail.** If a site's full-text search times out, narrow it: one newspaper, one month a year, or download the issues' text and search it yourself. Old OCR text is messy ("Bertha" can come out as "Hertha"), so try likely misspellings.
+- **Find siblings through households and neighbors.** Read the whole census page, not just your person's lines. Relatives often lived together or next door, and relationship words like "brother-in-law" point to a sister's household. A sibling's own marriage record usually names the same parents, often with the mother's birth surname, which can test a contradiction in your person's records. No single record may say "brother" or "sister", so the link is usually PROBABLE, with the reasoning given.
+- **Look in the person's organizations' own publications.** Unions, fraternal and burial societies, synagogues and clubs printed journals and bulletins with election results, officer lists, group photos and lists of members who died. Year by year these can show a whole career. See section 10 of `references/sources-and-techniques.md`.
+- **Check what the family sends before filing it.** Compare the record's own ID, date and page with what they think it is. If it's a different year or record, say so gently and file it under what it really is. Save evidence with descriptive names (source, date, page, what it shows).
+- **Research quietly, and never contact anyone.** Don't email, message or call archives, cemeteries, libraries, other researchers or relatives on the family's behalf, and don't follow, thank, comment or post on genealogy sites. Anything others could notice is the family's choice to make. When someone would need to be asked, put it in Next steps with the contact details, and draft a message only if the family asks for one.
+- **Say what a search could and couldn't cover.** "No obituary found" means little if the site has no newspapers for that city and year. Note the coverage limit beside every NOT FOUND.
 - **Ask the family mid-research when they'd know.** "I found two men named Samuel Klein in the 1920 Bronx census, one a tailor and one a baker. Does either ring a bell?" That's cheaper than guessing.
 - **Never identify anyone by their face.** This covers old photos, yearbooks and comparing two pictures. Suggest who someone may be only from captions, name order, dates and places, explain why, and let the family decide. If a relative recognizes the person, label it FAMILY ACCOUNT. If only the caption or name order points to them, it's PROBABLE at best. See section 9 of `references/sources-and-techniques.md`.
 - **Leave "are you human?" checks to the family.** Never try to complete or get around one. Give them the link and say what to look for. They can open the page themselves, or save a copy or screenshot and share it. Until you've read the page, anything a search summary says about it is an UNVERIFIED LEAD.
 - **Things you can't do for them:** buy records, enter credentials, or change family-tree sites. When a key record must be ordered (a death certificate, a naturalization file), say exactly where and how, and put it in Next steps.
+
+### Hunting for one photo, document or event
+
+Families often have one treasure they want most: "the photo of Grandpa with the senator", a lost certificate, the day something happened. Treat it as its own project, and read section 10 of `references/sources-and-techniques.md`. In short: pin down the event first (date, place, who organized it), then look for everyone who might have recorded it (the organization's own journal, press photographers and agencies, local newspapers, archives' photo collections), and keep the event and the person apart. That an event happened can be CONFIRMED while your person being there stays an INFERENCE until a record or caption names them.
+
+If the family closes a lead ("stop looking into that"), stop, note it in the notes file, and don't raise it again unless they do.
 
 ### Pausing and picking up again
 
@@ -69,6 +80,8 @@ Research often takes several conversations. If you can save files, keep one note
 - **Other leads,** best first.
 
 Below it, keep the log of records read, searches that found nothing, and people ruled out, so nobody repeats that work. Never put passwords in the notes.
+
+**Splitting the work.** When several sites each need the family to sign in or clear a check (a newspaper archive, a photo agency, FamilySearch), and your environment can start separate sessions or helpers, you can give each site its own, with a short brief: what to search, the rules above, and a notes file to write. Each should start by asking the family member to open the site and sign in themselves, and leave the report alone. Then merge the findings into the report yourself, after checking each one.
 
 When you return, read the notes first and re-read the report, because the family may have changed it. If they've set a relative aside, don't bring that research up again until they do.
 
@@ -116,6 +129,7 @@ Families will ask things like "How do we know they came from that town?", "Who w
 - **Answer from the report's own evidence.** Name the record, say how it was read (image or index), quote the key words, and give the label and the reasoning. If the answer was an inference, say so plainly: "That's my interpretation, not a record. Here's why I think it, and here's what would prove or disprove it."
 - **Then offer to go deeper,** and research if they want. Apply the same standards to new findings.
 - **If a finding changes the report,** say what changed (for example, a lead now confirmed, or a theory disproved) and offer an updated report or an addendum in the same format. Don't silently rewrite earlier conclusions.
+- **When the family wants a new version to send,** follow "Re-issuing the report" in `references/report-template.md`: fix every stale spot (not just the new section), save a new dated copy without overwriting the old one, and add a short "What's new since [date]" summary so relatives who read the last version can see what changed.
 - **If they bring a report from an earlier chat,** use its labels and sources as your starting point. Re-check any claim you're about to build on rather than trusting it blindly.
 - **If a question can't be answered online,** say which record would answer it and how to order it.
 

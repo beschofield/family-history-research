@@ -24,6 +24,7 @@ Rough guesses are fine. Photos, letters and old notes help too.
 ## Good to know
 
 - **Passwords:** never give Claude a password. If a site needs a sign-in, you do that yourself.
+- **Contacting people:** it never emails, messages or calls anyone for you, and does nothing on genealogy sites that others could notice. If someone needs to be asked, it tells you who and how.
 - **Living people:** reports leave out private details about them.
 - **Photos:** it won't identify people by their faces or use AI photo enhancers.
 - **Mistakes:** it can get things wrong. Check the label and the source before passing a fact on.
