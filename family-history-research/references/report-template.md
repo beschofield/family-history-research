@@ -35,7 +35,7 @@ One sentence on who the person was. Then:
    - Which records were read from original images and which only from indexes.
    - That handwriting readings are the assistant's own, and who could double-check them (for example, someone who reads German script).
    - What the family supplied, and that it was treated as leads.
-   - Where the evidence collection is (the Evidence tab, the evidence PDF, the folder), and that items are cited by number, such as "E7".
+   - Where the evidence collection is (the Evidence tab, the evidence PDF, the folder), and that items are cited by number, such as "E07".
 
 ## Summary at a glance
 
@@ -118,7 +118,7 @@ Then update the affected sections in the same style. Never silently drop an earl
 
 The evidence lives beside the report, not inside it: people want to look at, print or share a photo or clipping on its own. Keep it in three matching forms.
 
-**1. The master folder.** An `evidence/` folder next to the notes, the family's own copy of everything.
+**1. The master folder.** An `evidence/` folder next to the notes, the family's own copy of everything. If you can't save files, keep the catalog in the notes file and ask the family to save each picture or page themselves under its number.
 - Give each item the next number and never reuse or renumber one, because the report and old PDFs cite them. Name the file by its number, date and what it is: `E07 1934-01 union journal p29 election list.pdf`.
 - Keep a catalog file (`evidence/catalog.md`, or a table in the notes) with one row per item:
 

@@ -122,7 +122,7 @@ Deliver it in whatever document tool the environment offers: a shareable doc, an
 
 ### The evidence collection
 
-Keep every photo, clipping, record page and useful link the research turns up in one evidence collection, kept beside the report rather than inside it, so the family can look at, print or share a picture on its own. Give each item a number (E1, E2 …) that the report cites ("see E7"). Follow "The evidence collection" in `references/report-template.md`. In short:
+Keep every photo, clipping, record page and useful link the research turns up in one evidence collection, kept beside the report rather than inside it, so the family can look at, print or share a picture on its own. Give each item a two-digit number (E01, E02 …) that the report cites ("see E07"). Follow "The evidence collection" in `references/report-template.md`. In short:
 - **A master folder** (`evidence/`) with each file named by its number and what it is, and a catalog listing every item.
 - **An Evidence tab or page next to the report**, if the doc tool allows one, showing each picture with its caption, label and source, so relatives open it from the same link.
 - **An evidence PDF**, made alongside the report PDF, for anyone who won't use the doc.
