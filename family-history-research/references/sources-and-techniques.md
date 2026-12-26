@@ -12,6 +12,7 @@ Read the sections that fit the person: their country of origin, where they settl
 7. Identity matching
 8. Records that must be ordered
 9. Photos and yearbooks
+10. Hunting for one photo or event, and organizations' journals
 
 ---
 
@@ -64,6 +65,7 @@ City directories and newspapers fill the gaps between all of these.
 **NYC-specific**
 - The NYC Municipal Archives' historical vital records (a860-historicalvitalrecords.nyc.gov) hold birth, marriage and death certificates up to about 1949, many viewable free.
 - Reclaim the Records' NYC marriage indexes are on archive.org; later Manhattan and Queens marriage indexes (1950–1995) are on Fultonhistory.
+- **The New York Times archive** (TimesMachine) needs the family's subscription; they sign in themselves. The day-after story often names the hall, the crowd and who spoke. Automated searching there can get blocked quickly, so read the pages they open, or their screenshots.
 - Union archives: NYU's Tamiment Library (findingaids.library.nyu.edu) and Cornell's Kheel Center (archives.library.cornell.edu) hold many New York union records. Finding aids are online; the boxes are not, so they must be requested from the archivists.
 
 ## 4. Jewish and Eastern European sources
@@ -123,3 +125,32 @@ Say in Next steps where and how to order each one:
 - **Group photos:** if the caption names the group but not who is where, say the person may be in it, and don't point to anyone.
 - **Asking the family:** show the photo with its caption and ask an open question, such as "Do you recognize anyone here?" Record who said what, and how sure they were.
 - **Don't use AI photo enhancers or restorers.** They invent facial features, so the result may not be the real person's face. Plain enlarging, cropping and light sharpening are fine. Tell the family to keep the original, and use the original picture in the report. If an enlargement helps, add it next to the original with a caption saying it was enlarged or sharpened.
+
+## 10. Hunting for one photo or event, and organizations' journals
+
+**Pin down the event before the photo.** A family story ("he was photographed with the senator") usually has a findable event behind it.
+- Get the date and place from the most official record: a politician's library usually holds transcripts of every campaign stop, with the date and a place name. The American Presidency Project (presidency.ucsb.edu) has many online.
+- A place name in a transcript ("Union Hall") may be vague. The next day's big-city newspaper often names the building and its address, the crowd size and who was on the stage.
+- Put the day's stops in order. It helps match photos to the right stop.
+
+**Then list everyone who might have photographed it:**
+- **The organization's own photographer.** Unions and societies often hired one, and those negatives sometimes ended up in archives. Search finding aids for the organization's name with the date (written several ways: 6/14/1958, June 1958, 1958). Labor collections: NYU Tamiment (findingaids.library.nyu.edu), Cornell Kheel Center, Wayne State's Reuther Library. A finding aid line is CONFIRMED (index) that the photos exist; nobody has seen your person in them until someone looks.
+- **Press agencies.** Getty Images holds the Bettmann/UPI and many newspaper archives. Use its date filter (editorial, created on that exact day) and read every caption. A free account may show more than a signed-out search. Never buy, license or download images; record the image ID and caption.
+- **Local newspapers**, including neighborhood and foreign-language papers, and the organization's own journal (below).
+- **The family's own copy**, and who might have it now. If the family says not to pursue a person or their heirs, don't.
+
+**Keep the event and the person apart in the labels.** The event can be CONFIRMED (image) from a newspaper while "our person was there" is an INFERENCE (for example, from being an officer of the host group that year). That a photo shoot and an event are the same is PROBABLE when the date and organization match but no record links them.
+
+**Never contact people or archives yourself.** Put "view the negatives" or "ask the cemetery" in Next steps, with the box and item numbers or phone number, for the family to do.
+
+### Organizations' journals and bulletins
+
+National unions, fraternal orders and landsmanshaftn printed monthly journals with each local's news: election results with every officer's name, installation photos with "left to right" captions, convention delegates, and "In Memoriam" lists of members who died.
+- **HathiTrust** (babel.hathitrust.org) has scanned runs of many such journals, mostly free to read. Searching the whole library returns thousands of noisy hits. Instead find the journal's catalog record, which lists one volume per year, and search inside each volume: `https://babel.hathitrust.org/cgi/pt/search?q1=<surname>&id=<volume id>&sort=seq`. The results list page numbers with a snippet. The plain-text view of one page is `https://babel.hathitrust.org/cgi/ssd?id=<volume id>;seq=<page number>`.
+- **Go slowly.** HathiTrust limits rapid requests: "Resource Unavailable" on a volume that should exist, or a blocked page, means stop and come back later. Its bot check can stop an automated browser; then use the family's own browser (for example, Claude in Chrome) or ask them to open the page.
+- **Snippets and text view are machine-read text: CONFIRMED (index).** To confirm from the image, ask the family to open the page and use Download, then "This page (PDF)", and save it where you can read it. Check the volume ID on the file matches the year you expected.
+- **A short surname matches ordinary words** ("Hart" also matches misread "heart" and "part"). Read each hit in context, and only keep ones that fit the person's local and city.
+- **Build a year-by-year table** of offices held. Continuity solves same-name problems: a man who holds office every year until shortly before your person's death, and then appears "In Memoriam", is very probably your person, even if another man of the same name lived in the city earlier.
+- **Group photos:** captions give positions ("4th from left, second row seated"). Report the caption, not a face (see section 9). Note when a photo shows a whole group but names only a few.
+- Record which years you searched and found nothing, and which volumes wouldn't open, so the next search can skip or retry them.
+

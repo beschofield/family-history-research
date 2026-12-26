@@ -111,3 +111,14 @@ When follow-up research changes or adds to a report, update the report itself, a
 | --- | --- | --- | --- |
 
 Then update the affected sections in the same style. Never silently drop an earlier conclusion. If one is overturned, show that it was.
+
+---
+
+## Re-issuing the report
+
+When the family wants a fresh copy to send after new findings:
+
+1. **Fix every stale spot, not just the new section.** Check: the report date; the research dates and "Who did this research and how" (which records were read as images); the summary table (new rows, changed labels); the family tree diagram (new people, dashed lines that are now solid or the reverse); "Earlier notes: what held up"; "Contradictions" and "Still unknown"; "Homes in order"; Next steps (drop what's done, add new ones); Sources.
+2. **Save the new version with the date in its name** (for example, "… report - 2027-03-14.pdf") and keep the old one. Relatives may already have the old copy.
+3. **Add a short companion, "What's new since [date of the last version]"**, for relatives who read the last one. Biggest findings first, in two to four numbered lines. Then one section per topic with **Before:** and **Now:**, using the same labels as the report. Then a list of smaller changes (tree, tables, corrections) and the new next steps. Keep it to a few pages. If an earlier conclusion was overturned, say so here plainly.
+
