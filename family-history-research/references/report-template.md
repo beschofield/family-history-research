@@ -35,7 +35,7 @@ One sentence on who the person was. Then:
    - Which records were read from original images and which only from indexes.
    - That handwriting readings are the assistant's own, and who could double-check them (for example, someone who reads German script).
    - What the family supplied, and that it was treated as leads.
-   - Where copies of the record images are kept, if any were saved.
+   - Where the evidence collection is (the Evidence tab, the evidence PDF, the folder), and that items are cited by number, such as "E7".
 
 ## Summary at a glance
 
@@ -97,7 +97,7 @@ A checklist, in order of value, of records to order or places to ask. Give each 
 
 ## Sources
 
-Tables grouped by type (U.S. records, records from abroad, directories and newspapers, graves, archives), with columns record · ID or link · read as (Image / Index). Note which sites need a free account.
+Tables grouped by type (U.S. records, records from abroad, directories and newspapers, graves, archives), with columns record · ID or link · read as (Image / Index) · evidence number, if a copy was saved. Note which sites need a free account.
 
 ---
 
@@ -114,11 +114,35 @@ Then update the affected sections in the same style. Never silently drop an earl
 
 ---
 
+## The evidence collection
+
+The evidence lives beside the report, not inside it: people want to look at, print or share a photo or clipping on its own. Keep it in three matching forms.
+
+**1. The master folder.** An `evidence/` folder next to the notes, the family's own copy of everything.
+- Give each item the next number and never reuse or renumber one, because the report and old PDFs cite them. Name the file by its number, date and what it is: `E07 1934-01 union journal p29 election list.pdf`.
+- Keep a catalog file (`evidence/catalog.md`, or a table in the notes) with one row per item:
+
+  | No. | What it is | Date | Source and link | Read as | Label | Supports | Added |
+  | --- | --- | --- | --- | --- | --- | --- | --- |
+  | E07 | Union journal page listing the local's elected officers | Jan 1934 | HathiTrust, volume and page, with link | Image | CONFIRMED (image) | Officer in 1934 | 25 Dec 2026 |
+
+  "Supports" says which claim in the report the item backs. A link-only item (a record you could read but not save, a finding aid, a photo agency's image page) gets a row too, with "Link only" in "Read as" and no file.
+- What to save: page images and PDFs of records, clippings, photos, screenshots of index pages (as index), and the family's own scans. Crop a clipping to the article, keep a full-page copy too if it shows the paper's name and date, and note both.
+- What not to save: anything you were told not to download or buy (photo agency images: record the ID and caption only), and private details of living people (leave them out of the file, or don't save it).
+
+**2. An Evidence tab or page beside the report.** If the report is in a doc that allows a second tab or linked page, add one called "Evidence", linked from the report's "How to read this report" section. One entry per item, in number order or grouped by topic (photos, the hometown, work, family): the number and a short title, the picture itself where the tool can show it (a page image or a cropped clipping, not the whole PDF), one or two lines on what it shows, the date, the source with its link, and the label. Put pictures in last, after the words, because some tools ask for approval for each upload. Look at every file before you put it in a page others will see.
+
+**3. An evidence PDF.** Export the Evidence tab (or the catalog with its pictures) as its own dated PDF, next to the report PDF: "… evidence - 2027-03-14.pdf". Relatives who won't open the doc get the same pictures and captions.
+
+**When you add items,** add them to the folder, the catalog, the tab and the next evidence PDF, and list the new numbers in "What's new". Then the family can send just the new items, or the new evidence PDF, instead of the whole folder.
+
+**Sharing.** Newspaper pages and archive scans are usually fine for private family research, but they may be under copyright. Say so when the family wants to post them publicly, and keep the source on each one.
+
 ## Re-issuing the report
 
 When the family wants a fresh copy to send after new findings:
 
-1. **Fix every stale spot, not just the new section.** Check: the report date; the research dates and "Who did this research and how" (which records were read as images); the summary table (new rows, changed labels); the family tree diagram (new people, dashed lines that are now solid or the reverse); "Earlier notes: what held up"; "Contradictions" and "Still unknown"; "Homes in order"; Next steps (drop what's done, add new ones); Sources.
-2. **Save the new version with the date in its name** (for example, "… report - 2027-03-14.pdf") and keep the old one. Relatives may already have the old copy.
-3. **Add a short companion, "What's new since [date of the last version]"**, for relatives who read the last one. Biggest findings first, in two to four numbered lines. Then one section per topic with **Before:** and **Now:**, using the same labels as the report. Then a list of smaller changes (tree, tables, corrections) and the new next steps. Keep it to a few pages. If an earlier conclusion was overturned, say so here plainly.
+1. **Fix every stale spot, not just the new section.** Check: the evidence collection (new items in the folder, catalog and tab, and numbers cited in the report); the report date; the research dates and "Who did this research and how" (which records were read as images); the summary table (new rows, changed labels); the family tree diagram (new people, dashed lines that are now solid or the reverse); "Earlier notes: what held up"; "Contradictions" and "Still unknown"; "Homes in order"; Next steps (drop what's done, add new ones); Sources.
+2. **Save the new version, as a PDF too, with the date in its name** (for example, "… report - 2027-03-14.pdf") and keep the old one. Relatives may already have the old copy.
+3. **Add a short companion, "What's new since [date of the last version]"**, for relatives who read the last one. Biggest findings first, in two to four numbered lines. Then one section per topic with **Before:** and **Now:**, using the same labels as the report. Then the new evidence items by number, a list of smaller changes (tree, tables, corrections) and the new next steps. Keep it to a few pages. If an earlier conclusion was overturned, say so here plainly.
 
