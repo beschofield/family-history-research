@@ -2,6 +2,8 @@
 
 Read the sections that fit the person: their country of origin, where they settled, and their era. Sites change. If a tip here doesn't match what you see, trust what you see and tell the family.
 
+This file is about how to search and read records. For a longer list of where else to look (military service, schools, work, religion, courts, later life and more), and how to work out sources for a background not covered here, see `source-catalog.md`.
+
 ## Contents
 1. What tools you have, and what to do without them
 2. The usual research order
@@ -78,6 +80,7 @@ City directories and newspapers fill the gaps between all of these.
 - **Records are often kept at the district level,** so a village's births may be filed in the nearby district town (so check the neighboring towns' records too).
 - **Yiddish names and American names:** Rivka → Rose or Ruth; Yankel → Jacob or Jack; Malka → Molly; Gittel → Gussie; Leib → Louis or Leo; Moshe → Morris. These are common patterns, not rules. A match on one of them is PROBABLE at best on its own.
 - **Polish and German record terms:** *syn/córka* = son/daughter, *zamężna* = married (woman), *wada serca* = heart defect, *akuszerka/Hebamme* = midwife, *ur.* = born, *zm.* = died.
+- **More Jewish sources** (Vienna and Austria, Holocaust-era records, HIAS, landsmanshaft cemetery plots, Yizkor books, the Yiddish press): section 3 of `source-catalog.md`.
 
 ## 5. Other countries (starting points)
 
@@ -86,7 +89,7 @@ City directories and newspapers fill the gaps between all of these.
 - **Italy:** Antenati (antenati.cultura.gov.it), civil records by town; FamilySearch has many Italian collections.
 - **Germany:** church books often on FamilySearch or Matricula (data.matricula-online.eu). Civil registration began in 1874–76.
 - **Canada:** Library and Archives Canada censuses; provincial vital records.
-Look up FamilySearch's research wiki for the country and town. It lists what records exist and where.
+Look up FamilySearch's research wiki for the country and town. It lists what records exist and where. For any country or group, and for a fuller Irish example, follow section 12 of `source-catalog.md`.
 
 ## 6. Reading records: traps
 

@@ -24,7 +24,8 @@ Ask first for:
 - The person's full name, plus nicknames, spellings and any name in another language (Yiddish, Polish, Italian, etc.). Birth surnames for anyone who may have taken a spouse's surname at marriage.
 - Approximate birth and death years and places, even rough ones ("born in Russia around 1890").
 - Parents, spouses, children and siblings, with whatever dates they know.
-- Places the person lived, and their work, religion and military service.
+- Places the person lived, and their work, religion and military service (which branch and war, and whether anyone has discharge papers, medals or photos in uniform).
+- Schools and colleges, unions, clubs, lodges and other groups they belonged to. Each one may have kept records or printed a newsletter.
 - Family stories: how they came to America, what they did, where they're buried.
 - Any documents, photos, letters, old notes or earlier research (from Ancestry, FamilySearch or a previous chat). Invite them to attach photos or scans.
 - What they most want to learn: the hometown, the parents, the burial place, or "everything."
@@ -43,6 +44,10 @@ Before researching, restate in a few lines what you know and what you'll look fo
 ## Stage 2: Research
 
 Read `references/sources-and-techniques.md` before searching. It lists which sources work for which places and eras, how to read FamilySearch, Find a Grave, newspapers and European archives, and the traps that mislead researchers (same-name people, misread indexes, census age drift, name changes).
+
+Then read the parts of `references/source-catalog.md` that fit this person: military service, Jewish sources, schools, work, religion and clubs, government papers, courts and land, institutions, and later life. Build a long list of places to try before you start, not just the usual few, and go back to it when the obvious records run out.
+
+**Be creative beyond the lists.** If the person's country, group, religion, job or place isn't covered, or is covered thinly (an Irish, Italian or Mexican ancestor, a Quaker, a ship's officer, a nurse), don't fall back on generic records alone. Follow section 12 of `references/source-catalog.md`: list the life events, ask who would have written this person down at each one, think through the group's own history and organizations, and find out what records survive. Then give the family a specific list, best first. Mark sources you haven't opened yet as ideas to check.
 
 Work outward from the most certain facts. Usually that means death and burial records, then censuses, then marriage, naturalization and draft records, then immigration, then the old country. Each record usually names the next one to look for.
 
@@ -63,6 +68,7 @@ Habits that make the report trustworthy:
 - **Ask the family mid-research when they'd know.** "I found two men named Samuel Klein in the 1920 Bronx census, one a tailor and one a baker. Does either ring a bell?" That's cheaper than guessing.
 - **Never identify anyone by their face.** This covers old photos, yearbooks and comparing two pictures. Suggest who someone may be only from captions, name order, dates and places, explain why, and let the family decide. If a relative recognizes the person, label it FAMILY ACCOUNT. If only the caption or name order points to them, it's PROBABLE at best. See section 9 of `references/sources-and-techniques.md`.
 - **Leave "are you human?" checks to the family.** Never try to complete or get around one. Give them the link and say what to look for. They can open the page themselves, or save a copy or screenshot and share it. Until you've read the page, anything a search summary says about it is an UNVERIFIED LEAD.
+- **Add sources that worked.** When a source proves useful and isn't in `references/source-catalog.md`, offer to add it, and add it once the family agrees (section 13 of that file). Do the same when the family asks you to add one. Keep the entry general, with no family names, because the skill may be shared.
 - **Things you can't do for them:** buy records, enter credentials, or change family-tree sites. When a key record must be ordered (a death certificate, a naturalization file), say exactly where and how, and put it in Next steps.
 
 ### Hunting for one photo, document or event
