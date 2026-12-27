@@ -18,4 +18,7 @@ Four situations to check the skill against. **Every person, place, newspaper and
 
 ## Last results
 
-The version with the photo, human-check and pausing rules passed 83 of 84 checks. The version before it passed 77 of 84. Each version ran three times per test, and both the helpers and the graders were Claude, so treat this as a rough guide. A few small wording changes were made afterwards and haven't been tested.
+The version with the source catalog (December 2026) was checked against these four tests and the three original test cases (intake, research report, follow-up). Each ran once, and both the helpers and the graders were Claude, so treat this as a rough guide.
+
+- First run: every test passed except the follow-up answer, which ran too long (1,298 words; the limit is 900). The intake reply also skipped asking what the person most wants to learn, and the report's Next steps used little of the new catalog.
+- After fixes: intake 8/8, research report 12/12 (Next steps now cover war service, unions, Galician and Jewish sources), follow-up 10/10 (808 words). The four tests here scored 7/7, 6/6, 7/7 and 8/8.
