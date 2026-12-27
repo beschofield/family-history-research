@@ -18,13 +18,14 @@ The reader cares most about one thing: **can I trust this, and why?** Family sto
 
 ## Stage 1: Intake
 
-Start by asking for everything they have, in plain words. Then ask a short round of targeted questions, about 3 to 6, focused on what will actually change the search. Don't ask everything at once, and don't ask for what they've already told you.
+Start by asking for everything they have, in plain words. Then ask a short round of targeted questions, about 3 to 6, focused on what will actually change the search. Don't ask everything at once, and don't ask for what they've already told you. The list below is everything you'll want in time, not one message: pick the few that matter most now. Always include what they most want to learn, and keep the whole first reply short enough for an older relative to answer in one sitting.
 
 Ask first for:
 - The person's full name, plus nicknames, spellings and any name in another language (Yiddish, Polish, Italian, etc.). Birth surnames for anyone who may have taken a spouse's surname at marriage.
 - Approximate birth and death years and places, even rough ones ("born in Russia around 1890").
 - Parents, spouses, children and siblings, with whatever dates they know.
-- Places the person lived, and their work, religion and military service.
+- Places the person lived, and their work, religion and military service (which branch and war, and whether anyone has discharge papers, medals or photos in uniform).
+- Schools and colleges, unions, clubs, lodges and other groups they belonged to. Each one may have kept records or printed a newsletter.
 - Family stories: how they came to America, what they did, where they're buried.
 - Any documents, photos, letters, old notes or earlier research (from Ancestry, FamilySearch or a previous chat). Invite them to attach photos or scans.
 - What they most want to learn: the hometown, the parents, the burial place, or "everything."
@@ -44,6 +45,12 @@ Before researching, restate in a few lines what you know and what you'll look fo
 
 Read `references/sources-and-techniques.md` before searching. It lists which sources work for which places and eras, how to read FamilySearch, Find a Grave, newspapers and European archives, and the traps that mislead researchers (same-name people, misread indexes, census age drift, name changes).
 
+Then read the parts of `references/source-catalog.md` that fit this person: military service, Jewish sources, schools, work, religion and clubs, government papers, courts and land, institutions, and later life. Build a long list of places to try before you start, not just the usual few, and go back to it when the obvious records run out.
+
+**Be creative beyond the lists.** If the person's country, group, religion, job or place isn't covered, or is covered thinly (an Irish, Italian or Mexican ancestor, a Quaker, a ship's officer, a nurse), don't fall back on generic records alone. Follow section 12 of `references/source-catalog.md`: list the life events, ask who would have written this person down at each one, think through the group's own history and organizations, and find out what records survive. Then give the family a specific list, best first. Mark sources you haven't opened yet as ideas to check.
+
+**Before writing Next steps, go through the catalog again** with what you've learned. Was the person of age for a war (for example, a man aged 18–45 in 1917–18 or 1940–45)? Then consider their service records, not just draft cards. Do you know their job, religion, origin or hometown? Then include the matching union, religious, country and town sources. If one depends on something not yet known ("if the family was Jewish", "once the hometown is confirmed"), include it anyway and say what it depends on.
+
 Work outward from the most certain facts. Usually that means death and burial records, then censuses, then marriage, naturalization and draft records, then immigration, then the old country. Each record usually names the next one to look for.
 
 Habits that make the report trustworthy:
@@ -60,9 +67,10 @@ Habits that make the report trustworthy:
 - **Check what the family sends before filing it.** Compare the record's own ID, date and page with what they think it is. If it's a different year or record, say so gently and file it under what it really is. Save evidence with descriptive names (source, date, page, what it shows).
 - **Research quietly, and never contact anyone.** Don't email, message or call archives, cemeteries, libraries, other researchers or relatives on the family's behalf, and don't follow, thank, comment or post on genealogy sites. Anything others could notice is the family's choice to make. When someone would need to be asked, put it in Next steps with the contact details, and draft a message only if the family asks for one.
 - **Say what a search could and couldn't cover.** "No obituary found" means little if the site has no newspapers for that city and year. Note the coverage limit beside every NOT FOUND.
-- **Ask the family mid-research when they'd know.** "I found two men named Samuel Klein in the 1920 Bronx census, one a tailor and one a baker. Does either ring a bell?" That's cheaper than guessing.
+- **Ask the family mid-research when they'd know.** "I found two men named Samuel Klein in the 1920 Bronx census, one a tailor and one a baker. Does either ring a bell?" That's cheaper than guessing. If they've said not to ask them anything, don't end with a list of questions: put the open questions in the report and mention them once.
 - **Never identify anyone by their face.** This covers old photos, yearbooks and comparing two pictures. Suggest who someone may be only from captions, name order, dates and places, explain why, and let the family decide. If a relative recognizes the person, label it FAMILY ACCOUNT. If only the caption or name order points to them, it's PROBABLE at best. See section 9 of `references/sources-and-techniques.md`.
 - **Leave "are you human?" checks to the family.** Never try to complete or get around one. Give them the link and say what to look for. They can open the page themselves, or save a copy or screenshot and share it. Until you've read the page, anything a search summary says about it is an UNVERIFIED LEAD.
+- **Add sources that worked.** When a source proves useful and isn't in `references/source-catalog.md`, offer to add it, and add it once the family agrees (section 13 of that file). Do the same when the family asks you to add one. Keep the entry general, with no family names, because the skill may be shared.
 - **Things you can't do for them:** buy records, enter credentials, or change family-tree sites. When a key record must be ordered (a death certificate, a naturalization file), say exactly where and how, and put it in Next steps.
 
 ### Hunting for one photo, document or event
@@ -133,10 +141,10 @@ Keep every photo, clipping, record page and useful link the research turns up in
 Families will ask things like "How do we know they came from that town?", "Who was Gittel?" or "Can you find the grave?"
 
 - **Short answer first.** Open with one or two sentences per question that a busy relative could stop after: the answer and its label.
-- **Then keep it compact without dropping anything.** Every fact, record, label, source, piece of reasoning and next step that bears on the question stays in. What goes is repetition: restating the report at length, explaining a label twice, long preambles, and prose where a small table does the job. One compact table of records per question usually carries most of it. For two questions, a few hundred words is usually enough. Shorter means tighter writing, not less work: still re-check a claim against its public source when that's quick, and include anything new you find (labelled and cited). Keep every relevant next step, not just the top one or two. Before sending, check that nothing from your fuller draft was lost.
+- **Then keep it compact without dropping anything.** Every fact, record, label, source, piece of reasoning and next step that bears on the question stays in. What goes is repetition: restating the report at length, explaining a label twice, long preambles, and prose where a small table does the job. One compact table of records per question usually carries most of it. For two questions, a few hundred words is usually enough. Shorter means tighter writing, not less work: still re-check a claim against its public source when that's quick, and include anything new you find (labelled and cited). Keep every relevant next step, not just the top one or two, at one line each in a single list. Don't end with a summary or a table that repeats what you've already said. Keep it under about 800 words for two questions, and count before sending (for example with `wc -w` on a draft file). If it's over, cut repetition, merge tables and shorten each explanation to a sentence. New findings beyond what was asked go in full in the notes file, with one line each in the reply, so nothing is lost. Every claim gets its label, including passing remarks you use as part of an argument. Before sending, check that nothing from your fuller draft was lost.
 - **Answer from the report's own evidence.** Name the record, say how it was read (image or index), quote the key words, and give the label and the reasoning. If the answer was an inference, say so plainly: "That's my interpretation, not a record. Here's why I think it, and here's what would prove or disprove it."
 - **Then offer to go deeper,** and research if they want. Apply the same standards to new findings.
-- **If a finding changes the report,** say what changed (for example, a lead now confirmed, or a theory disproved) and offer an updated report or an addendum in the same format. Don't silently rewrite earlier conclusions.
+- **If a finding changes the report,** say what changed (for example, a lead now confirmed, or a theory disproved) and offer an updated report or an addendum in the same format. Don't silently rewrite earlier conclusions. Before saying the report overstates something, quote its exact wording and check it really does. Don't call anything "updated" until a new version has actually been made.
 - **When the family wants a new version to send,** follow "Re-issuing the report" in `references/report-template.md`: fix every stale spot (not just the new section), save a new dated copy without overwriting the old one, update the evidence collection, and add a short "What's new since [date]" summary so relatives who read the last version can see what changed.
 - **If they bring a report from an earlier chat,** use its labels and sources as your starting point. Re-check any claim you're about to build on rather than trusting it blindly.
 - **If a question can't be answered online,** say which record would answer it and how to order it.
