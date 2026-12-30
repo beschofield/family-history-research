@@ -131,13 +131,13 @@ Say in Next steps where and how to order each one:
 
 ## 10. Hunting for one photo or event, and organizations' journals
 
-**Pin down the event before the photo.** A family story ("he was photographed with the senator") usually has a findable event behind it.
-- Get the date and place from the most official record: a politician's library usually holds transcripts of every campaign stop, with the date and a place name. The American Presidency Project (presidency.ucsb.edu) has many online.
-- A place name in a transcript ("Union Hall") may be vague. The next day's big-city newspaper often names the building and its address, the crowd size and who was on the stage.
+**Pin down the event before the photo.** A family story ("she was photographed with a famous pilot") usually has a findable event behind it.
+- Get the date and place from the most official record. For a politician's visit, for example, their library usually holds transcripts of every campaign stop, with the date and a place name. The American Presidency Project (presidency.ucsb.edu) has many online.
+- A place name in a transcript ("Memorial Hall") may be vague. The next day's big-city newspaper often names the building and its address, the crowd size and who was on the stage.
 - Put the day's stops in order. It helps match photos to the right stop.
 
 **Then list everyone who might have photographed it:**
-- **The organization's own photographer.** Unions and societies often hired one, and those negatives sometimes ended up in archives. Search finding aids for the organization's name with the date (written several ways: 6/14/1958, June 1958, 1958). Labor collections: NYU Tamiment (findingaids.library.nyu.edu), Cornell Kheel Center, Wayne State's Reuther Library. A finding aid line is CONFIRMED (index) that the photos exist; nobody has seen your person in them until someone looks.
+- **The organization's own photographer.** Unions and societies often hired one, and those negatives sometimes ended up in archives. Search finding aids for the organization's name with the date (written several ways: 9/3/1947, September 1947, 1947). Labor collections: NYU Tamiment (findingaids.library.nyu.edu), Cornell Kheel Center, Wayne State's Reuther Library. A finding aid line is CONFIRMED (index) that the photos exist; nobody has seen your person in them until someone looks.
 - **Press agencies.** Getty Images holds the Bettmann/UPI and many newspaper archives. Use its date filter (editorial, created on that exact day) and read every caption. A free account may show more than a signed-out search. Never buy, license or download images; record the image ID and caption.
 - **Local newspapers**, including neighborhood and foreign-language papers, and the organization's own journal (below).
 - **The family's own copy**, and who might have it now. If the family says not to pursue a person or their heirs, don't.

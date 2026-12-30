@@ -212,7 +212,7 @@ The same four steps work for an Italian, Swedish, Mexican, Chinese, German, Gree
 When research turns up a source that proved useful and isn't in this catalog (a database, an archive, a record type or a tip), offer the family to add it, so the next search starts from it. Add it only after they agree.
 
 - Add it below, under "Added during research," with: the date, what kind of person it helps (place, group, era, topic), the source's name and link, what it holds, and a one-line tip on using it (free or paid, needs an account, how to search).
-- Keep it general. Don't name the family or any living person, because this skill may be shared with others. Write "a Galician-born union officer in 1950s New York," not a name.
+- Keep it general. Don't name the family or any living person, because this skill may be shared with others. Write "a Norwegian-born ship's carpenter in 1890s Seattle," not a name.
 - Add only sources you actually used or opened, not ones from a search summary.
 - If a source fits an existing section well, it can go there instead; note the date beside it.
 - If you can't edit this file, give the family the entry as text and tell them where to paste it.
