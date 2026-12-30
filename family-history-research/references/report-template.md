@@ -119,12 +119,12 @@ Then update the affected sections in the same style. Never silently drop an earl
 The evidence lives beside the report, not inside it: people want to look at, print or share a photo or clipping on its own. Keep it in three matching forms.
 
 **1. The master folder.** An `evidence/` folder next to the notes, the family's own copy of everything. If you can't save files, keep the catalog in the notes file and ask the family to save each picture or page themselves under its number.
-- Give each item the next number and never reuse or renumber one, because the report and old PDFs cite them. Name the file by its number, date and what it is: `E07 1934-01 union journal p29 election list.pdf`.
+- Give each item the next number and never reuse or renumber one, because the report and old PDFs cite them. Name the file by its number, date and what it is: `E07 1926-05 college newspaper p3 graduation list.pdf`.
 - Keep a catalog file (`evidence/catalog.md`, or a table in the notes) with one row per item:
 
   | No. | What it is | Date | Source and link | Read as | Label | Supports | Added |
   | --- | --- | --- | --- | --- | --- | --- | --- |
-  | E07 | Union journal page listing the local's elected officers | Jan 1934 | HathiTrust, volume and page, with link | Image | CONFIRMED (image) | Officer in 1934 | 25 Dec 2026 |
+  | E07 | College newspaper page listing that year's graduates | May 1926 | archive.org, issue and page, with link | Image | CONFIRMED (image) | Graduated in 1926 | 25 Dec 2026 |
 
   "Supports" says which claim in the report the item backs. A link-only item (a record you could read but not save, a finding aid, a photo agency's image page) gets a row too, with "Link only" in "Read as" and no file.
 - What to save: page images and PDFs of records, clippings, photos, screenshots of index pages (as index), and the family's own scans. Crop a clipping to the article, keep a full-page copy too if it shows the paper's name and date, and note both.
